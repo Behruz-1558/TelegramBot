@@ -1,0 +1,20 @@
+{
+  "name": "telegrambot",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "Behruz",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node ./index.js",
+    "dev": "nodemon ./index.js"
+  },
+  "devDependencies": {
+    "@types/node-telegram-bot-api": "^0.64.13"
+  },
+  "dependencies": {
+    "node-telegram-bot-api": "^0.67.0",
+    "nodemon": "^3.1.11"
+  }
+}
